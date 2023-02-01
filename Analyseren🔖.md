@@ -15,9 +15,20 @@ GRRR bestaat 20 jaar dit jaar. Er wordt een startup fund gestart, waar bedrijven
 - De website is toegankelijk
 - Geen kermis aan activiteiten, maar wel vrij in creatieve verleiding.
 
-## Doelgroep:
+## Doelgroep🫂
 
 De doelgroep zijn climate-tech startups die potentie hebben om op grote schaal eensignificante positieve impact hebben.
+
+## Contactgegevens📇
+
+Bedrijfsnaam: Grrr
+Prins Hendrikkade 21D
+1012 TL Amsterdam
+
+Contactpersonen: Rolf Coppens ([rolf@grrr.nl](mailto:rolf@grrr.nl)), Martijn Nieuwenhuizen ([martijn.nieuwenhuizen@grrr.nl](mailto:martijn.nieuwenhuizen@grrr.nl))
+
+Datum aanvraag: 09-01-2023
+Datum oplevering: 26-01-2023
 
 
 **Met de website willen we zo veel mogelijk bedrijven lokken om mee te doen met de kans op een zetje in de rug.**
