@@ -1,0 +1,5 @@
+<img width="273" alt="Screenshot 2022-12-18 at 21 52 21" src="https://user-images.githubusercontent.com/112861555/216140743-84807b12-8f1d-4d9b-ab2b-465ff8f2bf47.png">
+
+Het belangrijkste van dit project was het maken van een responsive-interactive website. Dit heb ik daarom veel getest. Hiervoor heb ik gebruik gemaakt van de live server. Hierdoor kan ik direct het resultaat zien van mijn code. Verder was mijn plan om een link aan te maken in mijn Github maar dat lukte mij niet. Ik denk dat het iets te maken heeft met mijn code (omdat ik in de framework vue.js ging werken)
+
+Dit probeerde ik te fixen (probeerde ook hulp te vragen bij mijn medestudenten en docenten) maar helaas kon ik geen oplossing vinden. Ik ga vanaf nu niks meer zelf proberen te leren of te "advanced" te proberen. Verder ging alles goed mijn website is responsive en interactive!
